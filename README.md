@@ -108,7 +108,7 @@ Each row shows the ticker, its payout ratio, and its debt-to-equity (D/E). Numbe
  
 ## Demo
 
-TODO: add video walkthrough link here before submitting.
+[Watch the video walkthrough on YouTube](https://youtu.be/hdmT5QYi6Y8)
 
 ## Author
  
